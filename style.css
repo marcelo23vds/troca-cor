@@ -1,0 +1,36 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: gold;
+}
+
+body {
+    display: grid;
+    place-content: center;
+    height: 100dvh;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 300px;
+}
+
+.container input {
+    font-size: 2rem;
+    text-align: center;
+}
+
+.container button {
+    padding-block: 8px;
+}
+
+.cor {
+    background-color: var(--bg-color);
+    transition: 3s;
+}
